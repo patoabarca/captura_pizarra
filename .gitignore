@@ -1,0 +1,25 @@
+# Ignorar claves de API y configuraciones de entorno (CRÍTICO)
+.env
+
+# Ignorar archivos pesados de modelos de IA (se descargan automáticamente si faltan)
+*.task
+
+# Ignorar calibración de pantalla específica de tu hardware/cámara
+board_config.json
+
+# Ignorar capturas de clase personales y PDFs de pruebas locales
+captures/*
+!captures/metadata.json
+
+# Ignorar archivos temporales y caché de Python
+__pycache__/
+*.pyc
+
+# Ignorar carpetas del entorno virtual (si usas venv)
+venv/
+.venv/
+env/
+
+# Ignorar configuraciones del editor IDE
+.vscode/
+.idea/

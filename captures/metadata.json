@@ -1,0 +1,107 @@
+[
+    {
+        "numero_captura": 1,
+        "fecha": "2026-08-07",
+        "hora": "17:17:54",
+        "confianza_gesto": 0.598843514919281,
+        "puntuacion_nitidez": 331.54000961277217,
+        "archivo_original": "capture_001_20260807_171754_original.jpg",
+        "archivo_pizarra": "capture_001_20260807_171754_board.jpg"
+    },
+    {
+        "numero_captura": 2,
+        "fecha": "2026-08-07",
+        "hora": "17:24:37",
+        "confianza_gesto": 0.6664636731147766,
+        "puntuacion_nitidez": 271.58753006981743,
+        "archivo_original": "capture_002_20260807_172437_original.jpg",
+        "archivo_pizarra": "capture_002_20260807_172437_board.jpg"
+    },
+    {
+        "numero_captura": 3,
+        "fecha": "2026-08-07",
+        "hora": "17:29:57",
+        "confianza_gesto": 0.5755738019943237,
+        "puntuacion_nitidez": 314.81924786011376,
+        "archivo_original": "capture_003_20260807_172957_original.jpg",
+        "archivo_pizarra": "capture_003_20260807_172957_board.jpg"
+    },
+    {
+        "numero_captura": 4,
+        "fecha": "2026-08-07",
+        "hora": "17:49:25",
+        "confianza_gesto": 0.6045765280723572,
+        "puntuacion_nitidez": 276.740079519897,
+        "archivo_original": "capture_004_20260807_174925_original.jpg",
+        "archivo_pizarra": "capture_004_20260807_174925_board.jpg"
+    },
+    {
+        "numero_captura": 5,
+        "fecha": "2026-08-07",
+        "hora": "18:08:31",
+        "confianza_gesto": 0.6826478838920593,
+        "puntuacion_nitidez": 324.03865200801425,
+        "archivo_original": "capture_005_20260807_180831_original.jpg",
+        "archivo_pizarra": "capture_005_20260807_180831_board.jpg",
+        "transcripcion": "El texto visible no es manuscrito, sino impreso, y la imagen está rotada 90 grados en sentido antihorario. Al rotar la imagen 90 grados en sentido horario para leer el texto horizontalmente, se observa lo siguiente: En la parte superior izquierda: 'DECEMBER DE VCEBC'. Debajo de esto: '(HOXDYBTE 3 EM)'. En la parte central: 'LED1'. En la parte derecha: '21'.",
+        "resumen": "La imagen muestra texto impreso que parece ser parte de una etiqueta de producto, incluyendo la palabra 'DECEMBER', un código o palabra 'VCEBC', otra secuencia 'HOXDYBTE 3 EM', la designación 'LED1' y el número '21'. No se presenta un tema académico o explicación.",
+        "partes_ilegibles": []
+    },
+    {
+        "numero_captura": 6,
+        "fecha": "2026-08-07",
+        "hora": "18:09:16",
+        "confianza_gesto": 0.6274608373641968,
+        "puntuacion_nitidez": 308.87650386810304,
+        "archivo_original": "capture_006_20260807_180916_original.jpg",
+        "archivo_pizarra": "capture_006_20260807_180916_board.jpg",
+        "transcripcion": "La imagen muestra texto impreso en una superficie oscura, no una pizarra. El texto está invertido y rotado. Leyendo las palabras tal como aparecen en la imagen (de derecha a izquierda, de arriba a abajo): 'CVE' (parcialmente legible), 'IMOXID', 'ВЕСЬБЕИЛ'. Si se corrige la orientación (rotando 180 grados y reflejando horizontalmente), el texto sería: 'ЭСУ', 'ДИХОМИ', 'ЛИЕБЬСЕВ'. En la parte izquierda, sobre un fondo azul, hay formas blancas muy borrosas que no son legibles.",
+        "resumen": "La imagen contiene texto impreso en cirílico, que aparece invertido y rotado. No es posible determinar el significado o el contexto del texto debido a su ilegibilidad parcial y la falta de información adicional.",
+        "partes_ilegibles": [
+            "La palabra 'CVE' es muy borrosa y difícil de confirmar.",
+            "Las formas blancas sobre el fondo azul en la parte izquierda son completamente ilegibles y no se pueden identificar (posiblemente iconos o texto pequeño).",
+            "El contexto de la superficie donde está el texto (si es una pizarra, un libro, una pantalla) no es claro."
+        ]
+    },
+    {
+        "numero_captura": 7,
+        "fecha": "2026-08-07",
+        "hora": "18:52:02",
+        "confianza_gesto": 0.674671471118927,
+        "puntuacion_nitidez": 79.23672719980877,
+        "archivo_original": "capture_007_20260807_185202_original.jpg",
+        "archivo_pizarra": "capture_007_20260807_185202_board.jpg",
+        "transcripcion": "Título/Producto: FILE COB\nDescripción: recepción de oxígeno insoluble\nFórmula/Símbolos: Σ n9 Γ\nLista de palabras: MATE | VARO | TASA",
+        "resumen": "La imagen muestra una etiqueta de producto con el nombre \"FILE COB\", una descripción sobre la \"recepción de oxígeno insoluble\", una fórmula \"Σ n9 Γ\" y una lista de tres palabras: \"MATE\", \"VARO\" y \"TASA\".",
+        "partes_ilegibles": [
+            "La última letra de \"FILE COB\" es ambigua, podría ser una 'P' o una 'B'."
+        ]
+    },
+    {
+        "numero_captura": 8,
+        "fecha": "2026-08-07",
+        "hora": "19:03:01",
+        "confianza_gesto": 0.635906994342804,
+        "puntuacion_nitidez": 123.50101119372992,
+        "archivo_original": "capture_008_20260807_190301_original.jpg",
+        "archivo_pizarra": "capture_008_20260807_190301_board.jpg",
+        "transcripcion": "AMOI\nRECETAS PARA MEDICAMENTOS\nPLAN AMBULATORIO CRÓNICO\nAsistencia Médica de urgencias",
+        "resumen": "El documento presenta información sobre un plan o servicio llamado AMOI, que incluye recetas para medicamentos, un plan ambulatorio crónico y asistencia médica de urgencias.",
+        "partes_ilegibles": [
+            "La palabra \"urgencias\" está parcialmente cortada en el texto \"Asistencia Médica de urgencias\"."
+        ]
+    },
+    {
+        "session_id": "20260807_191057",
+        "numero_captura": 1,
+        "fecha": "2026-08-07",
+        "hora": "19:12:01",
+        "confianza_gesto": 0.5998007655143738,
+        "puntuacion_nitidez": 79.10316371188223,
+        "archivo_original": "capture_20260807_191057_001_original.jpg",
+        "archivo_pizarra": "capture_20260807_191057_001_board.jpg",
+        "transcripcion": "INSTITUTO DE OBRA MÉDICO ASISTENCIAL\nIOMA\nPLAN AMBULATORIO CRÓNICO\nRECETAS PARA MEDICAMENTOS",
+        "resumen": "La pizarra muestra información relacionada con el Instituto de Obra Médico Asistencial (IOMA), específicamente mencionando el \"Plan Ambulatorio Crónico\" y \"Recetas para Medicamentos\".",
+        "partes_ilegibles": []
+    }
+]
